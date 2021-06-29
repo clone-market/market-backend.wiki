@@ -233,3 +233,20 @@ HTTP STATUS
 |------|---|
 |200|비밀번호 변경 성공|
 |400|잘못된 요청, 존재하지 않는 계정|
+
+# 상품 목록 조회
+## REQUEST
+### URL 
+```
+GET /api/v2/products
+```
+### Parameter
+|Name|Type|Description|Required|
+|------|---|---|---|
+|orderKeyword|String|정렬조건|X|
+
+## RESPONSE
+HTTP STATUS
+|Status|Description|
+|------|---|
+|200|[{"productName":"계란", "price":"1300", "discountRate":"10", "shortDescription":"계란입니다"}, ...]|
